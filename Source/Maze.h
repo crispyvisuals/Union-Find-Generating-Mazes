@@ -67,6 +67,29 @@ public:
             throw std::invalid_argument("Cells must be neighbors");
         }
     }
+    bool hasWall(int row, int col, char direction) const {
+        if (row < 0 || row >= rows || col < 0 || col >= cols){
+            throw std::out_of_range("Cell is outside the maze");
+        }
+        int cell = getIndex(row, col);
+        if(direction == 'T'){
+            return cells[cell].top_wall;
+        }
+        else if (direction == 'B'){
+            return cells[cell].bottom_wall;
+        }
+        else if (direction == 'L') {
+            return cells[cell].left_wall;
+        }
+        else if (direction == 'R') {
+            return cells[cell].right_wall;
+        }
+
+        throw std::invalid_argument("Invalid wall direction");
+    
+    }
+
+    
 };
 
 #endif
