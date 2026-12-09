@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/chriss/Desktop/Union-Find-Generating-Mazes/Tests/output/test_maze'
+relocations:     []
+...
