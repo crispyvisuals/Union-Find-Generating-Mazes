@@ -1,4 +1,5 @@
 #include "../Source/MazeGenerator.h"
+#include "../Source/DFSBaseline.h"
 #include <iostream>
 
 using namespace std;
@@ -132,6 +133,15 @@ int main(){
         cout << "Test 2 Failed" << endl;
     }
 
+    DFSBaseline baseline(3, 3);
+
+    if (baseline.connected(0, 0, 2, 2, maze)) {
+        cout << "Test 3 Passed" << endl;
+    }
+    else {
+        cout << "Test 3 Failed" << endl;
+    }
+    
     return 0;
 
 
