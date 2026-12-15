@@ -50,10 +50,25 @@ int main() {
         cout << "Test 1 Failed" << endl;
     }
 
-    // Test 2: Every cell should be reachable
+    // Test 2: Every cell must be connected to every other cell
     DFSBaseline checker(3, 3);
+    
+    bool allConnected = true;
 
-    if (checker.connected(0, 0, 2, 2, maze)) {
+    for (int r1 = 0; r1 < 3; r1++) {
+        for (int c1 = 0; c1 < 3; c1++) {
+            for (int r2 = 0; r2 < 3; r2++) {
+                for (int c2 = 0; c2 < 3; c2++) {
+
+                    if (!checker.connected(r1, c1, r2, c2, maze)) {
+                        allConnected = false;
+                    }
+                }
+            }
+        }
+    }
+
+    if (allConnected) {
         cout << "Test 2 Passed" << endl;
     }
     else {

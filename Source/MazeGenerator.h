@@ -50,7 +50,7 @@ public:
         cols = c;
     }
 
-    Maze generate() {
+    Maze generate(unsigned int seed) {
         
         Maze maze(rows, cols);
 
@@ -61,8 +61,7 @@ public:
         std::vector<Wall> walls = createWalls();
 
         
-        std::random_device rd;
-        std::mt19937 gen(rd());
+        std::mt19937 gen(seed);
         std::shuffle(walls.begin(), walls.end(), gen);
 
         

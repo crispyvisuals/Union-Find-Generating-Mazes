@@ -65,7 +65,7 @@ int main(){
     MazeGenerator generator(3,3);
 
     // generating a random maze
-    Maze maze = generator.generate();
+    Maze maze = generator.generate(42);
 
     cout << "Maze generated successfully!" << endl;
 
@@ -141,7 +141,7 @@ int main(){
     else {
         cout << "Test 3 Failed" << endl;
     }
-    
+
     return 0;
 
 
