@@ -4,6 +4,8 @@
 
 #include <iostream>
 #include <vector>
+#include <random>
+
 
 using namespace std;
 
@@ -13,7 +15,9 @@ int main() {
 
     // Generate a maze using Union-Find
     MazeGenerator generator(rows, cols);
-    Maze maze = generator.generate(42);
+    random_device rd;
+    unsigned int seed = rd();
+    Maze maze = generator.generate(seed);
 
     cout << "Union-Find Generated Maze:" << endl;
     displayMaze(maze, rows, cols);
