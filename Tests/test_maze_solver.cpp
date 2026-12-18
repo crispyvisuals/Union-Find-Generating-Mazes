@@ -27,10 +27,10 @@ int main() {
 
     // test 2: Path ends at cell 8
     if (!path.empty() && path.back() == 8){
-        cout << "Test 1 Passed" << endl;
+        cout << "Test 2 Passed" << endl;
     }
     else {
-        cout << "Test 1 Failed" << endl;
+        cout << "Test 2 Failed" << endl;
     }
 
 

@@ -39,7 +39,7 @@ int main() {
 
     vector<int> sizes = {10, 25, 50, 100};
 
-    ofstream output("benchmark_results.csv");
+    ofstream output("benchmark_results.csv", ios::app);
 
     output << "Size,Cells,UnionFind_ms,DFS_ms\n";
 

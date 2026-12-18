@@ -20,14 +20,14 @@ DFS is also used to solve the maze. In a seperate DFS algorithm solves the gener
 This project is entirely C++ and compiled and ran with g++. All the code is downloadable through this repisitory.
 ### Run Demo
 From the main project directory run:
-`g++ -std=c++11 Source/main.cpp -o maze_demo`
-`./maze_demo`
+`g++ -std=c++11 Source/main.cpp -o Tests/output/maze_demo`
+`./Tests/output/maze_demo`
 
 This generates a maze using Union-Find and uses DFS to find a path entrance to exit, and print that path with the the indices of the maze.
 ### Run Benchmark
 From the main project directory run: 
-`g++ -std=c++11 Bench/benchmark.cpp -o benchmark`
-`./benchmark`
+`g++ -std=c++11 Bench/benchmark.cpp -o Bench/output/benchmark`
+`./Bench/output/benchmark`
 
 The benchmark compares Union-Find and DFS in how long it takes to generate a maze with the same seed across four maze sizes and records the average time to execute then outputs to terminal but also to a CSV file.
 
@@ -40,8 +40,8 @@ You can test any test file using the template above, it will tell you if each fi
 
 ## Example
 From the main project directory run:
-`g++ -std=c++11 Source/main.cpp -o maze_demo`
-`./maze_demo`
+`g++ -std=c++11 Source/main.cpp -o Tests/output/maze_demo`
+`./Tests/output/maze_demo`
 
 It will output an random Union-Find generated maze and output the DFS solving path:
 ![Generated Maze](Source/output/Main.png)
