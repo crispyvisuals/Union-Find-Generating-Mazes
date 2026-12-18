@@ -24,36 +24,35 @@
 ## 4. Complexity Analysis
 
 ### Time Complexity
+-
+-
 ### Space Complexity
+-
+-
 
 ## 5. Evaluation
 
 ### How We Measured Run Times
+-
+-
 ### Benchmark Results
+-
+-
 ### Performance Comparison
+-
+-
 
 ## 6. AI Usage
 
 ## 7. Team Contribution
 
 ### GitHub Collaboration
-
-### Project Overview
-
-
+-
+-
 
 
 
 
 
 
-
-
-
-
-
-
-
-
-## Conclusion
 
