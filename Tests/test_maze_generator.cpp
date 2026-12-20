@@ -98,6 +98,7 @@ int main(){
     
 
     int total = horizontal + vertical;
+    
     // checking if the maze has exactly 8 open passages
     if(total == 8)
     {
