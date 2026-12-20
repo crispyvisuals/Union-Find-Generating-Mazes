@@ -28,11 +28,16 @@ There is also a DFS maze solver implemented and used in the main demo as well. T
 
 ### Maze Representation
 
-The maze is represented by a two-dimensional grid of cells differing on the size given for the maze. Each cell has a top, bottom, left, right wall. At first every wall is present.
+The maze is represented by a two-dimensional grid of cells, depending on the size given for the maze. Each cell has a top, bottom, left, right wall. At first every wall is present.
 
 Every cell has its own integer index, which is given by its row * 5 + column value. This is useful for the values to be stored and accessed in a one-dimensional vector. The maze generator creates a list of possible walls between the neighboring cells. During this only right and bottom neighbors are considered, this is to ensure that the same wall is not included twice.
 
 The list of candidate walls is shuffled using a random seed, the generator then processes each wall and decides whether to remove it or keep it.
+
+This is the final maze when its all done
+
+<img width="343" height="249" alt="Screenshot 2026-12-20 at 11 33 29 AM" src="https://github.com/user-attachments/assets/aba08c99-80b5-4273-a431-267e6c4de956" />
+
 
 ### Union-Find Generation
 
@@ -51,7 +56,7 @@ If the second cell cant be reached, remove the wall. Otherwise, the wall stays. 
 
 ## 4. Complexity Analysis
 
-*n* is representing the total number of cells in a maze. For the square mazes generated, with side length L, *n* = L * L.
+*n* represents the total number of cells in a maze. For the square mazes generated, with side length L, *n* = L * L.
 
 ### Time Complexity
 
@@ -59,7 +64,7 @@ If the second cell cant be reached, remove the wall. Otherwise, the wall stays. 
 
 Union-Find generator processes approximately 2*n* candidate walls. Each wall requires connectivity checks and a possible union operation.
 
-Path compression and union by size have an amortized time complexity of Θ(a(*n*)) each.The function a(*n*) is the inverese Ackermann function, a very slowly growing function.
+Path compression and union by size have an amortized time complexity of Θ(a(*n*)) each.The function a(*n*) is the inverse Ackermann function, a very slowly growing function.
 
 Therefore, the overall time complexity:
 **Θ(*n*a(*n*))**
@@ -68,7 +73,7 @@ The inverse Ackermann function grows so slowly that the time complexity is very 
 
 #### DFS Baseline Generation
 
-DFS processes Θ(*n*) cnadidate walls. Each wall may need to search through Θ(*n*) cells to determine if two cells are connected.
+DFS processes Θ(*n*) candidate walls. Each wall may need to search through Θ(*n*) cells to determine if two cells are connected.
 
 Therefore, worst-case time complexity would be:
 **Θ(*n^2^*)**
@@ -86,7 +91,7 @@ Overall space complexity:
 
 #### DFS Baseline Generation
 
-Similarly for DFS generation, it stores the maze, candidate walls, and a visited array for connectivity searches. These require space that is proportional to the number of cells, *n*.
+Similarly, for DFS generation, it stores the maze, candidate walls, and a visited array for connectivity searches. These require space that is proportional to the number of cells, *n*.
 
 Overall space complexity:
 **Θ(*n*)**
@@ -121,17 +126,17 @@ The benchmark results show how much better the performance of Union-Find is than
 
 ## 6. AI Usage
 
-We used ChatGPT as a tool throuhgout the devolpment of this project. AI helped us to understand the Union-Find data structure, understand any code we were implementing, troubleshoot any issues in C++.
+We used ChatGPT as a tool throughout the development of this project. AI helped us to understand the Union-Find data structure, understand any code we were implementing, and troubleshoot any issues in C++.
 
 Any issues that we had with AI in this project were usually based on our prompting to the AI, and the AI misinterpreting our prompts. These issues were easily fixable, and we knew that any AI code was working through testing the code through test files.
 
-AI was also used to create a graph for the slideshow of our project, this was generated using Gemini.
+AI was also used to create a graph for the slideshow of our project; this was generated using Gemini.
 
 ## 7. Team Contribution
 
 ### GitHub Collaboration
  
-We used GitHub to collaborate on this project, it helped to keep our code organzied, allowed us to know who has to contribute next and what to contribute next based on our plan. We both shared our work, code, and changes through pushes and commits to the repository.
+We used GitHub to collaborate on this project; it helped keep our code organized and let us know who to contribute next and what to contribute based on our plan. We both shared our work, code, and changes through pushes and commits to the repository.
 
 ### Contributions
 
